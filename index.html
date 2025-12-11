@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Movie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style = "text-align:center; font-weight: bold">
+        <h1>Movie Booking</h1>
+    </div>
+    <div id="totalBooked" style="text-align: center;">
+        Total Booked:
+    </div>
+
+    <div style="text-align: center; margin: 20px;">
+        <label for="findSlot">Find Slot:</label>
+        <input type="number" id="findSlot" placeholder="Enter seat number">
+    </div>
+
+
+    <div>
+        <form onsubmit="handleFormSubmit(event)">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="username">
+            <label for="seat">Seat Number</label>
+            <input type="number" id="seat" placeholder="seat number">
+
+            <button id="addDetails">Add</button>
+        </form>
+    </div>
+
+
+
+    <ul></ul>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
